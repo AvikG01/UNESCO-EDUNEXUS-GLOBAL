@@ -1,0 +1,46 @@
+# Dependencies
+node_modules/
+vendor/
+**/node_modules/
+**/vendor/
+
+# Environment files
+.env
+**/.env
+!.env.example
+!**/.env.example
+
+# Laravel storage logs & sessions & views
+**/storage/logs/*.log
+**/storage/framework/cache/data/*
+**/storage/framework/sessions/*
+**/storage/framework/views/*
+
+# SQLite databases
+*.sqlite
+**/*.sqlite
+
+# OS and Editor artifacts
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+.next/
+dist/
+build/
+**/.env.*
+.env.*
+__pycache__/
+*.pyc
+.venv/
+venv/
+coverage/
+*.log
+*.sqlite3
+.pytest_cache/
+.mypy_cache/
+.turbo/
+out/
+target/
